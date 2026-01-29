@@ -1,0 +1,14 @@
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\bin\Debug\net10.0\pw290126.exe
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\bin\Debug\net10.0\pw290126.deps.json
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\bin\Debug\net10.0\pw290126.runtimeconfig.json
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\bin\Debug\net10.0\pw290126.dll
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\bin\Debug\net10.0\pw290126.pdb
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\obj\Debug\net10.0\pw290126.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\obj\Debug\net10.0\pw290126.AssemblyInfoInputs.cache
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\obj\Debug\net10.0\pw290126.AssemblyInfo.cs
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\obj\Debug\net10.0\pw290126.csproj.CoreCompileInputs.cache
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\obj\Debug\net10.0\pw290126.dll
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\obj\Debug\net10.0\refint\pw290126.dll
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\obj\Debug\net10.0\pw290126.pdb
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\obj\Debug\net10.0\pw290126.genruntimeconfig.cache
+C:\Users\1\OneDrive\Документы\Programming projects\C# projects\pw290126\obj\Debug\net10.0\ref\pw290126.dll
